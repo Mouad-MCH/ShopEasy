@@ -1,9 +1,12 @@
+import Hero from "../components/Home/Hero"
+import ProductsSection from "../components/Home/ProductsSection"
 
 const Home = () => {
   return (
-    <div>
-      <h1 className="text-center bg-red-400npx create-next-app@latest">Home</h1>
-    </div>
+    <main>
+        <Hero />
+        <ProductsSection />
+    </main>
   )
 }
 

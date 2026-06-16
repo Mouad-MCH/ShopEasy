@@ -1,5 +1,6 @@
 import Link from "next/link"
 import CartButton from "../ui/CartButton"
+import { Theme } from "./Theme"
 
 
 const Navbar = () => {
@@ -17,8 +18,8 @@ const Navbar = () => {
             <CartButton />
           </Link>
         </nav>
-  
-        <p>theme</p>
+
+        <Theme/>
       </div>
     </header>
   )
