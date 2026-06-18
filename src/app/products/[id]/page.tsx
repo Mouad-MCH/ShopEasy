@@ -1,6 +1,5 @@
 import AddToCartButton from "@/src/components/ui/AddToCartButton";
 import { products } from "@/src/data/products";
-import { Product } from "@/src/types";
 import Image from "next/image";
 import Rating from "@/src/components/ui/Rating"
 
@@ -12,7 +11,9 @@ const page = async ({params} : PageProps<"/products/[id]">) => {
 
     const { id } = await params;
 
-    const product: Product   = products.find((p) => p.id === parseInt(id)) 
+    const product = products.find((p) => p.id === parseInt(id))
+
+    if (!product) return <p>Product not found</p>
 
   return (
     <section className="flex items-center max-sm:flex-col gap-2 pb-50">
