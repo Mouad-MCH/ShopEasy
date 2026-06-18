@@ -1,10 +1,13 @@
-import React from 'react'
+import Cart from "@/src/components/Cart/Cart"
+
 
 const page = () => {
+
+
   return (
-    <div>
-      <h1>Cart page</h1>
-    </div>
+    <section>
+      <Cart />
+    </section>
   )
 }
 

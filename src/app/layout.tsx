@@ -42,7 +42,7 @@ export default function RootLayout({
         >*/} 
         <CartProvider>
           <Navbar/>
-          {children}
+          <main className="flex-1">{children}</main>
           <Footer />
         </CartProvider>
       {/**   </ThemeProvider>*/} 

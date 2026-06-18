@@ -1,11 +1,7 @@
-import React from 'react'
+import ProductsPage from "@/src/components/Products/ProductsPage"
 
 const page = () => {
-  return (
-    <div>
-      <h1>Product page</h1>
-    </div>
-  )
+  return <ProductsPage />
 }
 
 export default page

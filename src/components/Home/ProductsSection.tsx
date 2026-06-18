@@ -8,8 +8,8 @@ const ProductsSection = () => {
   const featuredProducts = products.slice(0, 8)
 
   return (
-    <section className='ProductsSection'>
-        <div className="flex-between mb-6">
+    <section className='ProductsSection flex flex-col items-center'>
+        <div className="flex-between mb-10 w-full">
             <h2 className="text-ink-muted text-lg font-extrabold">Products</h2>
             <Link href="/products" className="flex items-center gap-2 font-bold text-primary hover:text-primary-hover">
                all Products

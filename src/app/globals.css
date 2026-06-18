@@ -105,7 +105,7 @@
   }
 
   .grid--3 {
-    @apply grid md:grid-cols-4 sm:grid-cols-2 grid-cols-1 gap-5;
+    @apply grid lg:grid-cols-4 sm:grid-cols-3 grid-cols-1 gap-5;
   }
 
 }
@@ -131,7 +131,7 @@
 
   /* Card */
   .card {
-    @apply w-80 p-5 rounded-lg bg-surface shadow-xl hover:shadow-none transition-all duration-300 cursor-pointer;
+    @apply lg:w-80 max-sm:w-80 p-5 rounded-lg bg-surface shadow-xl hover:shadow-none transition-all duration-300 cursor-pointer;
     
     & .card__top {
       @apply relative w-full h-50 rounded-md bg-ink-placeholder overflow-hidden;
@@ -141,6 +141,21 @@
       @apply flex-between gap-3;
     }
   }
+
+  /* Cart Page */
+
+  .cartItem {
+    @apply flex-between bg-surface rounded-lg p-4 mt-5;
+
+    & .count {
+      @apply flex items-center gap-4;
+
+      & .btn {
+        @apply h-6 w-6 rounded-md bg-surface-alt flex-center hover:cursor-pointer hover:bg-ink-muted;
+      }
+    }
+  }
+
 }
 
 

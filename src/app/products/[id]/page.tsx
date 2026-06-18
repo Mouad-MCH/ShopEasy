@@ -4,6 +4,10 @@ import { Product } from "@/src/types";
 import Image from "next/image";
 import Rating from "@/src/components/ui/Rating"
 
+export function generateStaticParams() {
+  return products.map((p) => ({ id: String(p.id) }))
+}
+
 const page = async ({params} : PageProps<"/products/[id]">) => {
 
     const { id } = await params;
@@ -11,7 +15,7 @@ const page = async ({params} : PageProps<"/products/[id]">) => {
     const product: Product   = products.find((p) => p.id === parseInt(id)) 
 
   return (
-    <section className="flex items-center gap-2 pb-30 ">
+    <section className="flex items-center max-sm:flex-col gap-2 pb-50">
       <div className="relative detalis_left bg-ink-placeholder w-150 h-100 rounded-lg">
         <Image
           src={product.image}
