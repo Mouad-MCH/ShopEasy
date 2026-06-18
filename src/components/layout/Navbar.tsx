@@ -6,14 +6,14 @@ import { Theme } from "./Theme"
 const Navbar = () => {
   return (
     <header>
-      <div className="logo">
+      <Link className="logo" href='/'>
         <h1>Shop<span className="text-primary">Easy</span></h1>
-      </div>
-      
-      <div className="flex items-center gap-5">
+      </Link>
+
+      <div className="flex items-center gap-3 sm:gap-5">
         <nav>
-          <Link className="link" href='/'>Home</Link>
-          <Link className="link" href='/products'>Products</Link>
+          <Link className="link max-sm:hidden" href='/'>Home</Link>
+          <Link className="link max-sm:hidden" href='/products'>Products</Link>
           <Link href='/cart'>
             <CartButton />
           </Link>

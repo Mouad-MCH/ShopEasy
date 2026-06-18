@@ -71,6 +71,7 @@
     font-size: var(--text-base);
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
   }
 
   a {
@@ -101,7 +102,7 @@
   }
 
   section {
-    @apply p-10;
+    @apply px-4 py-8 sm:p-10;
   }
 
   .grid--3 {
@@ -114,7 +115,7 @@
 @layer components {
   /* Navbar */
   header {
-    @apply px-10 py-5 w-full flex-between bg-surface;
+    @apply px-4 sm:px-10 py-3 sm:py-5 w-full flex-between bg-surface;
 
     & nav {
       @apply flex items-center gap-5 text-md font-bold;
@@ -131,7 +132,7 @@
 
   /* Card */
   .card {
-    @apply lg:w-80 max-sm:w-80 p-5 rounded-lg bg-surface shadow-xl hover:shadow-none transition-all duration-300 cursor-pointer;
+    @apply w-full sm:w-80 p-5 rounded-lg bg-surface shadow-xl hover:shadow-none transition-all duration-300 cursor-pointer;
     
     & .card__top {
       @apply relative w-full h-50 rounded-md bg-ink-placeholder overflow-hidden;
