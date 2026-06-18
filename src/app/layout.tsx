@@ -4,6 +4,7 @@ import "./globals.css";
 import Navbar from "../components/layout/Navbar";
 import { ThemeProvider } from "../context/theme-provider";
 import Footer from "../components/layout/Footer";
+import CartProvider from "../context/Cart-provider";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -33,16 +34,18 @@ export default function RootLayout({
     >
 
       <body className="min-h-full flex flex-col">
-        <ThemeProvider
+{/**        <ThemeProvider
             attribute="class"
             defaultTheme="system"
             enableSystem
             disableTransitionOnChange
-        >
+        >*/} 
+        <CartProvider>
           <Navbar/>
           {children}
           <Footer />
-        </ThemeProvider>
+        </CartProvider>
+      {/**   </ThemeProvider>*/} 
       </body>
     </html>
   );
